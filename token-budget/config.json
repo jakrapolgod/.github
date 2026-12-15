@@ -1,0 +1,22 @@
+{
+  "timezone": "Asia/Bangkok",
+  "utc_offset_hours": 7,
+  "reset_weekday": 3,
+  "reset_time": "15:59",
+
+  "thresholds_pct": { "yellow": 50, "orange": 75, "red": 90 },
+  "thursday_reserve_pct": 15,
+  "ahead_of_pace_margin_pct": 10,
+  "daily_quota_warn_ratio": 0.8,
+
+  "models": {
+    "green":  { "main": "opus",   "subagent": "sonnet" },
+    "yellow": { "main": "sonnet", "subagent": "haiku" },
+    "orange": { "main": "sonnet", "subagent": "haiku" },
+    "red":    { "main": "haiku",  "subagent": "haiku" }
+  },
+
+  "auto_apply_settings": true,
+  "desktop_notify": true,
+  "chain_statusline": ""
+}
